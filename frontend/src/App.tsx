@@ -1,11 +1,10 @@
 import { useState } from "react";
 import { ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, Compass, Heart, Menu, Search, ShieldCheck, Sparkles, Users, X } from "lucide-react";
 
-const heroImage = "https://images.unsplash.com/photo-160021 rent-placeholder";
 const stays = [
   { name: "The Coastal Hideaway", place: "Umhlanga, KwaZulu-Natal", price: "R2,450", period: "night", tag: "Guest favourite", image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85", type: "Villa" },
   { name: "The Olive House", place: "Cape Town, Western Cape", price: "R1,890", period: "night", tag: "Design-led stay", image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85", type: "House" },
-  { name: "The Garden Suite", place: "Ballito, KwaZulu-Natal", price: "R980", period: "night", tag: "Quiet escape", image: "https://images.unsplash.com/photo-1613490493576-7jg-placeholder?auto=format&fit=crop&w=1000&q=85", type: "Suite" },
+  { name: "The Garden Suite", place: "Ballito, KwaZulu-Natal", price: "R980", period: "night", tag: "Quiet escape", image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85", type: "Suite" },
 ];
 
 function App() {
